@@ -6,4 +6,7 @@ import java.util.List;
 
 public interface ProductServices {
     public List<ProductsDTO> getAllProducts();
+    ProductsDTO createProduct(ProductsDTO productsDTO);
+    ProductsDTO updateProduct(Integer id, ProductsDTO productsDTO);
+    void deleteProduct(Integer id);
 }
